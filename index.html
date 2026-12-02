@@ -1,0 +1,483 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#101f35">
+  <meta name="description" content="Explore mortgage education, home payment estimates, loan programs and homebuying resources from A&N Mortgage Services.">
+  <title>A&N Mortgage | A Clearer Way Home</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <div class="announcement">
+    <span>A&amp;N MORTGAGE SERVICES, INC.</span>
+    <span class="announcement-right">A clearer path to home financing</span>
+  </div>
+
+  <header class="site-header">
+    <a class="brand" href="#home" aria-label="A and N Mortgage home">
+      <span class="brand-mark">A<span>&amp;</span>N</span>
+      <span class="brand-name">MORTGAGE SERVICES</span>
+    </a>
+
+    <button class="menu-toggle" id="menuToggle" aria-label="Open navigation" aria-expanded="false">
+      <span></span><span></span><span></span>
+    </button>
+
+    <nav class="main-nav" id="mainNav">
+      <a href="#tools">Mortgage tools</a>
+      <a href="#programs">Loan programs</a>
+      <a href="#journey">Homebuying guide</a>
+      <a href="#learn">Mortgage education</a>
+      <a class="nav-cta" href="https://www.anmtg.com/mortgage-application" target="_blank" rel="noopener">Official A&amp;N application <span>↗</span></a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero" id="home">
+      <div class="hero-grid">
+        <div class="hero-copy">
+          <div class="eyebrow"><span class="eyebrow-line"></span> A&amp;N MORTGAGE SERVICES</div>
+          <h1>A clearer way<br>to move <em>forward.</em></h1>
+          <p class="hero-lead">
+            Home financing is a big decision. Get the information,
+            tools and guidance to understand your options before
+            you take your next step.
+          </p>
+          <div class="hero-actions">
+            <a class="button button-light" href="#tools">Explore mortgage tools <span>→</span></a>
+            <a class="text-link text-link-light" href="#journey">Understand the process <span>→</span></a>
+          </div>
+          <div class="hero-note">
+            <span class="note-dot"></span>
+            Information designed to make mortgage decisions easier to understand.
+          </div>
+        </div>
+
+        <div class="hero-panel">
+          <div class="panel-top">
+            <span class="panel-label">YOUR HOME FINANCING TOOLKIT</span>
+            <span class="panel-icon">↗</span>
+          </div>
+          <div class="panel-feature">
+            <div class="feature-number">01</div>
+            <div>
+              <h3>Estimate your payment</h3>
+              <p>Explore a monthly payment using your own assumptions.</p>
+            </div>
+          </div>
+          <div class="panel-feature">
+            <div class="feature-number">02</div>
+            <div>
+              <h3>Explore loan programs</h3>
+              <p>Learn about different ways a home may be financed.</p>
+            </div>
+          </div>
+          <div class="panel-feature">
+            <div class="feature-number">03</div>
+            <div>
+              <h3>Understand each step</h3>
+              <p>See what happens from preparation through closing.</p>
+            </div>
+          </div>
+          <div class="panel-bottom">
+            <span>KNOW MORE. PLAN WITH CONFIDENCE.</span>
+            <span class="panel-line"></span>
+          </div>
+        </div>
+      </div>
+      <div class="hero-bottom">
+        <span>CHICAGO ROOTS. BROADER REACH.</span>
+        <span>ESTABLISHED 2002</span>
+        <span>100% WOMEN-OWNED</span>
+      </div>
+    </section>
+
+    <section class="trust-strip" aria-label="Company information">
+      <div><strong>2002</strong><span>Year established</span></div>
+      <div><strong>100%</strong><span>Women-owned company</span></div>
+      <div><strong>Chicago</strong><span>Company headquarters</span></div>
+      <div><strong>30+</strong><span>Mortgage program options published by A&amp;N</span></div>
+    </section>
+
+    <section class="section tools-section" id="tools">
+      <div class="section-heading">
+        <div>
+          <div class="eyebrow"><span class="eyebrow-line"></span> PLAN WITH INFORMATION</div>
+          <h2>Make the numbers<br><em>make sense.</em></h2>
+        </div>
+        <p class="section-intro">
+          A home price is only one part of the picture. Explore estimated
+          monthly costs and see how changing your assumptions can change
+          the result.
+        </p>
+      </div>
+
+      <div class="calculator-layout">
+        <div class="calculator-card">
+          <div class="calculator-title">
+            <div>
+              <span class="small-label">MORTGAGE PLANNING TOOL</span>
+              <h3>Estimate a monthly payment</h3>
+            </div>
+            <span class="calculator-badge">Interactive calculator</span>
+          </div>
+
+          <div class="form-grid">
+            <label class="field">
+              <span>Home purchase price</span>
+              <div class="input-wrap"><span>$</span><input id="homePrice" type="number" min="1" step="1000" value="400000"></div>
+            </label>
+            <label class="field">
+              <span>Down payment</span>
+              <div class="input-wrap"><span>$</span><input id="downPayment" type="number" min="0" step="500" value="40000"></div>
+            </label>
+            <label class="field">
+              <span>Interest rate (annual)</span>
+              <div class="input-wrap"><input id="interestRate" type="number" min="0" max="30" step="0.01" value="6.5"><span>%</span></div>
+            </label>
+            <label class="field">
+              <span>Loan term</span>
+              <div class="input-wrap"><input id="loanTerm" type="number" min="1" max="50" step="1" value="30"><span>years</span></div>
+              <small>Type the number of years you want to estimate.</small>
+            </label>
+            <label class="field">
+              <span>Annual property taxes</span>
+              <div class="input-wrap"><span>$</span><input id="propertyTax" type="number" min="0" step="100" value="6000"></div>
+            </label>
+            <label class="field">
+              <span>Annual home insurance</span>
+              <div class="input-wrap"><span>$</span><input id="homeInsurance" type="number" min="0" step="50" value="1800"></div>
+            </label>
+            <label class="field">
+              <span>Monthly HOA fees</span>
+              <div class="input-wrap"><span>$</span><input id="hoaFees" type="number" min="0" step="10" value="0"></div>
+            </label>
+            <label class="field">
+              <span>Monthly PMI estimate</span>
+              <div class="input-wrap"><span>$</span><input id="pmiCost" type="number" min="0" step="5" value="0"></div>
+              <small>Enter an estimate if applicable. Actual PMI varies.</small>
+            </label>
+          </div>
+
+          <div class="calculator-actions">
+            <button class="button button-primary" id="calculateButton" type="button">Calculate payment <span>→</span></button>
+            <button class="reset-button" id="resetCalculator" type="button">Reset values</button>
+          </div>
+          <p class="validation-message" id="calculatorError" role="alert"></p>
+        </div>
+
+        <aside class="result-card" aria-live="polite">
+          <div class="result-kicker">YOUR ESTIMATED MONTHLY PAYMENT</div>
+          <div class="result-total" id="monthlyTotal">$2,528<span>/mo</span></div>
+          <p class="result-caption">Based on the information entered. This is an estimate, not a loan offer.</p>
+          <div class="result-divider"></div>
+          <div class="result-row"><span>Principal &amp; interest</span><strong id="principalInterest">$2,275</strong></div>
+          <div class="result-row"><span>Property taxes</span><strong id="monthlyTax">$500</strong></div>
+          <div class="result-row"><span>Home insurance</span><strong id="monthlyInsurance">$150</strong></div>
+          <div class="result-row"><span>HOA fees</span><strong id="monthlyHoa">$0</strong></div>
+          <div class="result-row"><span>PMI estimate</span><strong id="monthlyPmi">$0</strong></div>
+          <div class="result-divider"></div>
+          <div class="result-row result-loan"><span>Estimated loan amount</span><strong id="loanAmount">$360,000</strong></div>
+          <div class="result-row"><span>Down payment</span><strong id="downDisplay">$40,000</strong></div>
+          <div class="result-footnote">Your actual payment may also include other costs. Taxes, insurance, mortgage insurance, rates and fees can change.</div>
+        </aside>
+      </div>
+
+      <div class="calculator-explainer">
+        <div class="explainer-icon">i</div>
+        <div>
+          <strong>What does this estimate include?</strong>
+          <p>This tool estimates principal and interest using a standard fixed-rate payment formula, then adds the tax, insurance, HOA and PMI amounts you enter. It does not determine eligibility, provide a rate quote, or include every possible cost.</p>
+        </div>
+      </div>
+
+      <div class="secondary-tools">
+        <div class="secondary-heading">
+          <div class="eyebrow"><span class="eyebrow-line"></span> PLAN YOUR BUDGET</div>
+          <h3>What might fit your monthly budget?</h3>
+          <p>Try a planning estimate based on income and monthly debt. This is not a lender qualification.</p>
+        </div>
+        <div class="budget-tool">
+          <div class="budget-fields">
+            <label class="field"><span>Gross monthly income</span><div class="input-wrap"><span>$</span><input id="monthlyIncome" type="number" min="0" value="9000"></div></label>
+            <label class="field"><span>Monthly debt payments</span><div class="input-wrap"><span>$</span><input id="monthlyDebt" type="number" min="0" value="700"></div></label>
+            <label class="field"><span>Housing budget guideline</span><div class="input-wrap"><input id="housingRatio" type="number" min="1" max="60" value="30"><span>%</span></div></label>
+          </div>
+          <button class="button button-outline" id="budgetButton" type="button">Estimate budget</button>
+          <div class="budget-result" aria-live="polite">
+            <span>Illustrative monthly housing budget</span>
+            <strong id="budgetResult">$2,000</strong>
+            <small id="budgetExplanation">Based on the selected percentage of gross monthly income, less monthly debt payments.</small>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section programs-section" id="programs">
+      <div class="section-heading">
+        <div>
+          <div class="eyebrow"><span class="eyebrow-line"></span> EXPLORE YOUR OPTIONS</div>
+          <h2>One goal.<br><em>Different paths.</em></h2>
+        </div>
+        <p class="section-intro">
+          A&amp;N publishes a range of mortgage program categories.
+          The right option depends on the property, borrower, goals
+          and current program guidelines.
+        </p>
+      </div>
+
+      <div class="program-grid">
+        <a class="program-card" href="https://www.anmtg.com/mortgage-programs" target="_blank" rel="noopener">
+          <span class="program-index">01 / PURCHASE</span>
+          <h3>Conventional loans</h3>
+          <p>Explore a widely used mortgage category for home purchases and other eligible transactions.</p>
+          <span class="program-link">Explore program <b>↗</b></span>
+        </a>
+        <a class="program-card" href="https://www.anmtg.com/mortgage-programs" target="_blank" rel="noopener">
+          <span class="program-index">02 / PURCHASE</span>
+          <h3>FHA loans</h3>
+          <p>Learn about a government-backed mortgage option with program-specific qualification rules.</p>
+          <span class="program-link">Explore program <b>↗</b></span>
+        </a>
+        <a class="program-card" href="https://www.anmtg.com/mortgage-programs" target="_blank" rel="noopener">
+          <span class="program-index">03 / ELIGIBILITY BASED</span>
+          <h3>VA loans</h3>
+          <p>Understand home financing options for eligible veterans, service members and other qualifying borrowers.</p>
+          <span class="program-link">Explore program <b>↗</b></span>
+        </a>
+        <a class="program-card" href="https://www.anmtg.com/mortgage-programs" target="_blank" rel="noopener">
+          <span class="program-index">04 / SPECIALTY</span>
+          <h3>Jumbo loans</h3>
+          <p>Explore financing for higher-value properties where standard conforming loan limits may not apply.</p>
+          <span class="program-link">Explore program <b>↗</b></span>
+        </a>
+        <a class="program-card featured-program" href="https://www.anmtg.com/mortgage-programs" target="_blank" rel="noopener">
+          <span class="program-index">05 / SPECIALTY</span>
+          <h3>Doctor Loan Program</h3>
+          <p>Explore A&amp;N's doctor mortgage program and ask about current professional, property and credit requirements.</p>
+          <span class="program-link">Explore program <b>↗</b></span>
+        </a>
+        <a class="program-card" href="https://www.anmtg.com/mortgage-programs" target="_blank" rel="noopener">
+          <span class="program-index">06 / EXISTING HOMEOWNERS</span>
+          <h3>Refinance options</h3>
+          <p>Learn how refinancing may change a mortgage's rate, term or structure, subject to costs and eligibility.</p>
+          <span class="program-link">Explore program <b>↗</b></span>
+        </a>
+        <a class="program-card" href="https://www.anmtg.com/mortgage-programs" target="_blank" rel="noopener">
+          <span class="program-index">07 / PROPERTY FINANCING</span>
+          <h3>Investment property</h3>
+          <p>Explore financing categories for eligible residential investment properties.</p>
+          <span class="program-link">Explore program <b>↗</b></span>
+        </a>
+        <a class="program-card" href="https://www.anmtg.com/mortgage-programs" target="_blank" rel="noopener">
+          <span class="program-index">08 / PROPERTY FINANCING</span>
+          <h3>Construction &amp; renovation</h3>
+          <p>Learn about financing categories for building or improving a property.</p>
+          <span class="program-link">Explore program <b>↗</b></span>
+        </a>
+      </div>
+      <div class="program-footer">
+        <p>These are educational summaries, not a complete list of available products. Program availability and guidelines can change.</p>
+        <a class="text-link" href="https://www.anmtg.com/mortgage-programs" target="_blank" rel="noopener">See A&amp;N's published program information ↗</a>
+      </div>
+    </section>
+
+    <section class="doctor-section">
+      <div class="doctor-content">
+        <div class="eyebrow eyebrow-light"><span class="eyebrow-line"></span> A SPECIALTY FINANCING OPTION</div>
+        <h2>Doctor Loan Program.<br><em>Know what to ask.</em></h2>
+        <p>A&amp;N lists a Doctor mortgage program among its financing options. If you're a medical professional exploring a home purchase, learn which professions qualify, how the program treats student debt, what down payment options may be available and what property rules apply.</p>
+        <a class="button button-light" href="https://www.anmtg.com/mortgage-programs" target="_blank" rel="noopener">View A&amp;N program information <span>↗</span></a>
+        <p class="doctor-disclaimer">Program details, eligibility, rates, down payment requirements and terms must be confirmed directly with A&amp;N. No specific terms or approval are promised here.</p>
+      </div>
+      <div class="doctor-side">
+        <div class="doctor-question"><span>01</span><div><strong>Who qualifies?</strong><p>Ask which medical professions and career stages are eligible.</p></div></div>
+        <div class="doctor-question"><span>02</span><div><strong>How is student debt treated?</strong><p>Ask how education loans are considered in the review.</p></div></div>
+        <div class="doctor-question"><span>03</span><div><strong>What are the property rules?</strong><p>Confirm occupancy, property type and loan limits.</p></div></div>
+        <div class="doctor-question"><span>04</span><div><strong>What costs should I plan for?</strong><p>Ask about down payment, closing costs and monthly payment.</p></div></div>
+      </div>
+    </section>
+
+    <section class="section journey-section" id="journey">
+      <div class="section-heading">
+        <div>
+          <div class="eyebrow"><span class="eyebrow-line"></span> THE HOME FINANCING JOURNEY</div>
+          <h2>Know what comes<br><em>next.</em></h2>
+        </div>
+        <p class="section-intro">
+          Mortgage steps can feel complicated when you don't know
+          what's coming. Here's a general overview of the process.
+          Your actual timeline may vary.
+        </p>
+      </div>
+
+      <div class="journey-list">
+        <article class="journey-step">
+          <div class="step-number">01</div>
+          <div class="step-main"><h3>Prepare your picture</h3><p>Review income, savings, recurring debts and your preferred monthly budget.</p></div>
+          <div class="step-detail"><strong>Helpful preparation</strong><p>Gather income records, account statements and a list of regular monthly obligations.</p></div>
+        </article>
+        <article class="journey-step">
+          <div class="step-number">02</div>
+          <div class="step-main"><h3>Explore loan options</h3><p>Discuss your goals and learn which mortgage programs may fit your situation.</p></div>
+          <div class="step-detail"><strong>Questions to ask</strong><p>Ask about rate type, term, down payment, closing costs, mortgage insurance and possible rate changes.</p></div>
+        </article>
+        <article class="journey-step">
+          <div class="step-number">03</div>
+          <div class="step-main"><h3>Get pre-approved</h3><p>A lender reviews information to determine whether you may qualify for financing.</p></div>
+          <div class="step-detail"><strong>Remember</strong><p>Pre-approval is not a final loan commitment. The lender may need more information and the property must meet applicable requirements.</p></div>
+        </article>
+        <article class="journey-step">
+          <div class="step-number">04</div>
+          <div class="step-main"><h3>Find a property and make an offer</h3><p>Work with your real estate professional to evaluate homes and submit an offer.</p></div>
+          <div class="step-detail"><strong>Plan ahead</strong><p>Consider the home's condition, taxes, insurance, association fees and other ownership costs.</p></div>
+        </article>
+        <article class="journey-step">
+          <div class="step-number">05</div>
+          <div class="step-main"><h3>Complete underwriting</h3><p>The lender reviews the application, documents, property details and other requirements.</p></div>
+          <div class="step-detail"><strong>Stay organized</strong><p>Respond to document requests promptly and ask before making major financial changes during the process.</p></div>
+        </article>
+        <article class="journey-step">
+          <div class="step-number">06</div>
+          <div class="step-main"><h3>Review and close</h3><p>Review final loan documents and closing figures before signing and completing the transaction.</p></div>
+          <div class="step-detail"><strong>Before signing</strong><p>Review your final payment, cash needed to close, loan terms and any questions with the appropriate professionals.</p></div>
+        </article>
+      </div>
+    </section>
+
+    <section class="section checklist-section" id="checklist">
+      <div class="checklist-copy">
+        <div class="eyebrow"><span class="eyebrow-line"></span> GET ORGANIZED</div>
+        <h2>Your preparation<br><em>checklist.</em></h2>
+        <p>Use this general checklist to keep track of common items that may be requested during a mortgage process. A lender will tell you exactly what is needed for your situation.</p>
+        <div class="checklist-progress">
+          <div class="progress-label"><span>YOUR PROGRESS</span><strong id="checkProgress">0 of 7 complete</strong></div>
+          <div class="progress-track"><span id="progressBar"></span></div>
+        </div>
+      </div>
+      <div class="checklist-items">
+        <label class="check-item"><input type="checkbox"><span><b>Income information</b><small>Recent pay information or other income records, as applicable.</small></span></label>
+        <label class="check-item"><input type="checkbox"><span><b>Employment details</b><small>Employer information and work history, if requested.</small></span></label>
+        <label class="check-item"><input type="checkbox"><span><b>Bank and asset records</b><small>Statements for accounts that may be used in the transaction.</small></span></label>
+        <label class="check-item"><input type="checkbox"><span><b>Monthly debt information</b><small>Regular payments and outstanding obligations.</small></span></label>
+        <label class="check-item"><input type="checkbox"><span><b>Identification</b><small>Identity documents requested through the lender's secure process.</small></span></label>
+        <label class="check-item"><input type="checkbox"><span><b>Property information</b><small>Purchase contract or property details, when available.</small></span></label>
+        <label class="check-item"><input type="checkbox"><span><b>Questions for the lender</b><small>Write down questions about rates, costs, timing and loan terms.</small></span></label>
+      </div>
+      <p class="privacy-reminder">Do not enter or upload personal financial documents into this demonstration website. Share sensitive information only through an A&amp;N-approved secure process.</p>
+    </section>
+
+    <section class="learn-section" id="learn">
+      <div class="section learn-inner">
+        <div class="section-heading">
+          <div>
+            <div class="eyebrow eyebrow-light"><span class="eyebrow-line"></span> MORTGAGE KNOWLEDGE</div>
+            <h2>Understand the<br><em>language.</em></h2>
+          </div>
+          <p class="section-intro section-intro-light">A little knowledge can make a big financial decision easier to discuss. Start with these important mortgage terms.</p>
+        </div>
+
+        <div class="glossary-grid">
+          <article class="glossary-card"><span>A</span><h3>Loan principal</h3><p>The amount of money borrowed, before interest and other costs.</p></article>
+          <article class="glossary-card"><span>B</span><h3>Interest rate</h3><p>The percentage charged for borrowing money. It is one factor in your payment.</p></article>
+          <article class="glossary-card"><span>C</span><h3>Loan term</h3><p>The time allowed to repay a loan, such as 15 or 30 years. Other terms may be available.</p></article>
+          <article class="glossary-card"><span>D</span><h3>Down payment</h3><p>The amount you pay toward the purchase price upfront.</p></article>
+          <article class="glossary-card"><span>E</span><h3>Closing costs</h3><p>Transaction expenses that may include lender, title, government and other fees.</p></article>
+          <article class="glossary-card"><span>F</span><h3>Escrow</h3><p>An account that may be used to collect and pay certain property expenses.</p></article>
+          <article class="glossary-card"><span>G</span><h3>APR</h3><p>An annual percentage rate that reflects interest and certain costs of credit.</p></article>
+          <article class="glossary-card"><span>H</span><h3>Pre-approval</h3><p>An initial review of borrower information. It is not a final commitment to lend.</p></article>
+          <article class="glossary-card"><span>I</span><h3>PMI</h3><p>Private mortgage insurance that may be required for some conventional loans.</p></article>
+          <article class="glossary-card"><span>J</span><h3>Equity</h3><p>The difference between a property's value and the debt secured by it.</p></article>
+          <article class="glossary-card"><span>K</span><h3>Fixed-rate mortgage</h3><p>A mortgage where the interest rate generally stays the same during the loan term.</p></article>
+          <article class="glossary-card"><span>L</span><h3>Adjustable-rate mortgage</h3><p>A mortgage whose interest rate can change according to its loan terms.</p></article>
+        </div>
+        <a class="text-link text-link-light glossary-link" href="https://www.anmtg.com" target="_blank" rel="noopener">Explore A&amp;N's official mortgage resources ↗</a>
+      </div>
+    </section>
+
+    <section class="section faq-section" id="faq">
+      <div class="section-heading">
+        <div>
+          <div class="eyebrow"><span class="eyebrow-line"></span> COMMON QUESTIONS</div>
+          <h2>Good questions<br><em>to start with.</em></h2>
+        </div>
+        <p class="section-intro">These answers explain general mortgage concepts. Loan terms and requirements depend on the specific program and lender review.</p>
+      </div>
+
+      <div class="faq-list">
+        <details class="faq-item"><summary>Can I choose my own loan term?</summary><p>Some mortgage programs offer several term options, while others have specific terms. You can enter a custom number of years in the estimate calculator on this page, but that does not mean a lender offers that exact term. Confirm available terms with A&amp;N.</p></details>
+        <details class="faq-item"><summary>Is my monthly mortgage payment just principal and interest?</summary><p>Not always. Your total monthly housing cost may also include property taxes, homeowners insurance, mortgage insurance and association fees. Some costs may be paid separately rather than through the mortgage servicer.</p></details>
+        <details class="faq-item"><summary>What is the difference between a fixed and adjustable rate?</summary><p>A fixed-rate mortgage generally keeps the same interest rate for the agreed term. An adjustable-rate mortgage can change according to the loan's adjustment schedule and terms. Ask how and when the rate can change.</p></details>
+        <details class="faq-item"><summary>Does a pre-approval guarantee my loan?</summary><p>No. A pre-approval is an early review, not a final commitment to lend. The lender may still need to verify information, review the property and complete underwriting.</p></details>
+        <details class="faq-item"><summary>How much money should I plan for beyond the down payment?</summary><p>There may be closing costs, prepaid expenses, inspections, moving expenses, repairs and ongoing homeownership costs. Ask for a detailed estimate for your specific transaction.</p></details>
+        <details class="faq-item"><summary>Can I compare different loan programs?</summary><p>Yes. Ask a qualified mortgage professional to compare available programs using the same purchase price and assumptions. Compare interest rate, APR, fees, cash to close, monthly payment and important loan terms.</p></details>
+      </div>
+    </section>
+
+    <section class="leadership-section" id="leadership">
+      <div class="leadership-inner">
+        <div>
+          <div class="eyebrow eyebrow-light"><span class="eyebrow-line"></span> A&amp;N LEADERSHIP</div>
+          <h2>Leadership.<br><em>Experience.</em></h2>
+          <p>Learn more about the leadership of A&amp;N Mortgage Services through the company's published profiles.</p>
+          <a class="button button-light" href="https://www.anmtg.com/our-team" target="_blank" rel="noopener">View official A&amp;N team <span>↗</span></a>
+        </div>
+        <div class="leader-cards">
+          <a class="leader-card" href="https://www.anmtg.com/mlo/neena-vlamis" target="_blank" rel="noopener">
+            <span class="leader-role">OWNER &amp; CEO</span>
+            <strong>Neena Vlamis</strong>
+            <span class="leader-description">A&amp;N's published company leadership profile.</span>
+            <span class="leader-arrow">View profile ↗</span>
+          </a>
+          <a class="leader-card" href="https://www.anmtg.com/mlo/dean-vlamis" target="_blank" rel="noopener">
+            <span class="leader-role">CHIEF OPERATING OFFICER</span>
+            <strong>Dean Vlamis</strong>
+            <span class="leader-description">A&amp;N's published company leadership profile.</span>
+            <span class="leader-arrow">View profile ↗</span>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <section class="next-step-section">
+      <div class="next-step-inner">
+        <div class="eyebrow"><span class="eyebrow-line"></span> READY FOR THE NEXT STEP?</div>
+        <h2>Keep learning.<br><em>Then talk through your options.</em></h2>
+        <p>When you're ready to explore a real mortgage application, use A&amp;N's official website and secure application process.</p>
+        <div class="hero-actions">
+          <a class="button button-primary" href="https://www.anmtg.com/mortgage-application" target="_blank" rel="noopener">Visit official application <span>↗</span></a>
+          <a class="button button-outline" href="https://www.anmtg.com" target="_blank" rel="noopener">Visit A&amp;N Mortgage <span>↗</span></a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="footer-main">
+      <a class="brand brand-footer" href="#home">
+        <span class="brand-mark">A<span>&amp;</span>N</span>
+        <span class="brand-name">MORTGAGE SERVICES</span>
+      </a>
+      <p>A&amp;N Mortgage Services, Inc.<br>1945 N. Elston Ave.<br>Chicago, IL 60642</p>
+      <div class="footer-links">
+        <a href="https://www.anmtg.com" target="_blank" rel="noopener">Official website ↗</a>
+        <a href="https://www.anmtg.com/mortgage-programs" target="_blank" rel="noopener">Mortgage programs ↗</a>
+        <a href="https://www.anmtg.com/our-team" target="_blank" rel="noopener">Leadership and team ↗</a>
+        <a href="https://www.nmlsconsumeraccess.org/" target="_blank" rel="noopener">NMLS Consumer Access ↗</a>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© <span id="currentYear">2026</span> A&amp;N Mortgage Services, Inc. Website concept for review.</span>
+      <span>NMLS #19291 · <a href="https://www.anmtg.com/licensing/" target="_blank" rel="noopener">Licensing information ↗</a></span>
+    </div>
+    <p class="legal-note">This educational website concept is not an official A&amp;N Mortgage website and is not an offer or commitment to lend. Calculator outputs are illustrative estimates only and are not loan quotes, pre-approvals, financial advice or guarantees of eligibility. Rates, fees, program availability and guidelines may change. All loan applications and personal financial information should be handled only through A&amp;N's approved secure systems. Company names, marks, program descriptions and leadership information should be reviewed and approved by A&amp;N before publication.</p>
+  </footer>
+</body>
+</html>
+s
